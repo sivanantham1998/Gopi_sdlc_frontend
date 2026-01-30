@@ -9,7 +9,7 @@ function App() {
   const reg=(e)=>{
     e.preventDefault();
     try {
-      axios.post('http://localhost:2000/',{email,username,password}).then((s)=>{
+      axios.post('https://gopi-sdlc-erode.onrender.com/',{email,username,password}).then((s)=>{
         alert('Data saved!!!')
         console.log(s)
       }).catch((err)=>{
